@@ -29,9 +29,9 @@
 <div class="card">
 
 <h1>Chirpwise – Privacy Policy</h1>
-<p class="date">Effective date: December 7, 2026</p>
+<p class="date">Effective date: December 9, 2026</p>
 
-<p>This Privacy Policy explains how the Chirpwise app for Android ("Chirpwise", "the app", "we", "us") handles information when you use it. Chirpwise is developed by Luu Nguyen Thanh Sang, an individual developer based in Ho Chi Minh City, Vietnam.</p>
+<p>This Privacy Policy explains how the Chirpwise app for Android ("Chirpwise", "the app", "we", "us") handles information when you use it.</p>
 
 <div class="summary">
 <strong>In short</strong>
@@ -39,7 +39,7 @@
   <li>Sound identification runs entirely on your device. Your recordings are never uploaded.</li>
   <li>Your location is approximate, used only while the app is open, and never sent to our servers.</li>
   <li>Photos you choose to identify are sent to Google's Gemini service for analysis and are not stored by us.</li>
-  <li>There are no accounts, no ads, and no analytics or tracking SDKs. We do not sell your data.</li>
+  <li>There are no accounts and no ads. We use Google Firebase to count how the app is used and to receive crash reports, without your Advertising ID. You can turn this off in Settings. We do not sell your data.</li>
 </ul>
 </div>
 
@@ -60,6 +60,16 @@
 <h3>Purchases</h3>
 <p>Premium subscriptions are purchased and managed through Google Play. We do not receive or store your payment details. We may receive purchase information from Google Play (such as a purchase token and subscription status) to verify that your Premium access is active.</p>
 
+<h3>Usage statistics and crash reports (Firebase)</h3>
+<p>To understand how Chirpwise is used and to fix problems, the app uses Google Firebase Analytics and Firebase Crashlytics. They collect:</p>
+<ul>
+  <li><strong>App activity:</strong> app opens and how long the app is used, plus a few app events: a listening session ended (its length and how many species were found), a Photo ID result (for example “found” and the species code), an audio file was analysed, the Premium screen was opened, and a bird was added to the life list.</li>
+  <li><strong>Device and app information:</strong> device model, Android version, app version, language, and an approximate country or region worked out by Google from the connection.</li>
+  <li><strong>Crash reports:</strong> technical details of what went wrong when the app crashes (stack trace, device state).</li>
+  <li><strong>Identifiers:</strong> a random Firebase installation ID created by the app. The Advertising ID is not collected, and ad personalisation is turned off.</li>
+</ul>
+<p>Firebase never receives your recordings, photos, precise or approximate location from the phone, names or e-mail. You can stop sending usage statistics and crash reports at any time in <strong>Settings → Share anonymous usage &amp; crash data</strong>.</p>
+
 <h3>Downloads and technical data</h3>
 <p>The app downloads bird photos, sounds and region packs from our content servers on Cloudflare. As with any internet service, these servers and our hosting provider may automatically process technical data such as your IP address, device type and request time in order to deliver content, maintain security and prevent abuse. We do not use this data to identify you or build a profile.</p>
 
@@ -67,28 +77,30 @@
 <ul>
   <li>We do not require or offer user accounts.</li>
   <li>We do not show ads or use advertising identifiers.</li>
-  <li>We do not use analytics, tracking or crash-reporting SDKs.</li>
+  <li>We do not track you across other apps or websites, and we do not use data for advertising.</li>
   <li>We do not sell, rent or share your personal information for marketing.</li>
 </ul>
 
 <h2>3. Service providers</h2>
 <p>We rely on the following providers to operate the app. Each processes data only as needed to provide its service:</p>
 <ul>
-  <li><strong>Google</strong> – Gemini API (photo identification), Google Play (distribution, subscriptions, Play Integrity). <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
+  <li><strong>Google</strong> – Gemini API (photo identification), Google Play (distribution, subscriptions, Play Integrity), Firebase Analytics and Crashlytics (usage statistics, crash reports). <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> · <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a></li>
   <li><strong>Cloudflare</strong> – hosting of our server and content. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare Privacy Policy</a></li>
 </ul>
 
 <h2>4. Data retention</h2>
 <ul>
-  <li>Recordings, photos and sightings stay on your device until you delete them or uninstall the app.</li>
+  <li>Recordings, photos and sightings stay on your device until you delete them or uninstall the app. Your saved photos are not included in the app’s Google Drive backup.</li>
   <li>Photos sent for Photo ID are not stored on our server.</li>
   <li>Usage counters linked to the random install ID are kept only as long as needed to manage free usage limits and prevent abuse.</li>
+  <li>Firebase Analytics data is kept for 2 months; Crashlytics crash reports for 90 days.</li>
 </ul>
 
 <h2>5. Your choices</h2>
 <ul>
   <li>You can grant or revoke microphone, camera and location permissions at any time in your device settings. The app will continue to work with reduced features.</li>
   <li>You can delete saved sightings within the app, or remove all app data by clearing the app's storage or uninstalling it.</li>
+  <li>You can turn off usage statistics and crash reports in Settings → Share anonymous usage &amp; crash data.</li>
   <li>You can manage or cancel your subscription in Google Play.</li>
   <li>You can contact us to ask questions about, or request deletion of, any data associated with your install ID.</li>
 </ul>
@@ -103,10 +115,10 @@
 <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with a new effective date. Significant changes will also be noted in the app's release notes.</p>
 
 <h2>9. Contact</h2>
+<p>If you email us (for example to report a wrong identification), we use your email address and message only to reply to you and to improve the app.</p>
 <p>If you have questions about this Privacy Policy or your data, contact:<br>
 Luu Nguyen Thanh Sang<br>
 Email: <a href="mailto:sangluu1992@gmail.com">sangluu1992@gmail.com</a></p>
-<p>If you email us (for example to report a wrong identification), we use your email address and message only to reply to you and to improve the app.</p>
 
 </div>
 <footer>© 2026 Chirpwise</footer>
